@@ -1,4 +1,6 @@
 # Machine Learning & Data Science Problem Sets (Weeks 1 – 9)
+## Name: Parminder Singh
+## student Id: 25351400
 
 This repository contains Python scripts, Jupyter notebooks, datasets, and theoretical solutions covering foundational Python programming, data manipulation, exploratory data analysis, classical machine learning, feature engineering, deep learning with PyTorch, and computer vision (Weeks 1–9).
 
